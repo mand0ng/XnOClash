@@ -1,4 +1,4 @@
-package com.firstexpo
+package com.mandonggwapo123.xnoclash
 
 import android.app.Application
 import android.content.res.Configuration

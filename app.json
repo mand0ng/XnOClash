@@ -1,7 +1,34 @@
 {
   "expo": {
-    "name": "firstexpo",
-    "slug": "firstexpo",
-    "version": "1.0.0"
+    "name": "XnOClash",
+    "slug": "xnoclash",
+    "version": "1.0.0",
+    "scheme": "xnoclash",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "permissions": [
+        "android.permission.VIBRATE",
+        "android.permission.VIBRATE"
+      ],
+      "package": "com.mandonggwapo123.xnoclash"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "9b45a022-487e-482a-8e5b-0985995023f4"
+      }
+    }
   }
 }
